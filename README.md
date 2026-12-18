@@ -85,34 +85,54 @@ alt="Hanieh Akbari"
 </p>
 <br/>
 </div>
-◈ About Me
+
+## ◈ About Me
+
 I'm a software developer interested in building web and mobile applications. I enjoy creative thinking, solving technical problems, and turning ideas into practical projects.
-💻 Interested in Web and Mobile Application Development.
-🐍 Working with Python and Django.
-📱 Developing with Flutter and Dart.
-🔌 Improving my skills in API integration.
-🎨 Enjoy creative problem-solving and exploring new technologies.
-🤝 Open to learning and collaborating on development projects.
-🎯 Focused on building useful applications and growing as a software developer.
-◈ Technology Arsenal
+
+- 💻 Interested in Web and Mobile Application Development.
+- 🐍 Working with Python and Django.
+- 📱 Developing with Flutter and Dart.
+- 🔌 Improving my skills in API integration.
+- 🎨 Enjoy creative problem-solving and exploring new technologies.
+- 🤝 Open to learning and collaborating on development projects.
+- 🎯 Focused on building useful applications and growing as a software developer.
+
+---
+
+## ◈ Technology Arsenal
+
 <div align="center">
 <img src="https://skillicons.dev/icons?i=python,django,flutter,dart,html,css,cpp,postgres,git,github,vscode&theme=dark" alt="Python, Django, Flutter, Dart, HTML, CSS, C++, PostgreSQL, Git, GitHub and VS Code"/>
 </div>
-◈ Featured Project
+
+---
+
+## ◈ Featured Project
+
 <div align="center">
-🎵 Music Player App
+
+### 🎵 Music Player App
 <img
 src="https://img.shields.io/badge/PROJECT-IN%20PROGRESS-85CED1?style=for-the-badge&labelColor=0D1117&logo=flutter&logoColor=0D1117"
 alt="Project in progress"
 />
+
 </div>
+
 A mobile music player currently being developed with Flutter and Dart.
-Area	Details
-Platform	Mobile application
-Technology	Flutter · Dart
-Features	Music lists, audio playback, and player controls
-Status	In progress
-◈ Professional Network
+
+| Area | Details |
+| :--- | :--- |
+| **Platform** | Mobile application |
+| **Technology** | Flutter · Dart |
+| **Features** | Music lists, audio playback, and player controls |
+| **Status** | In progress |
+
+---
+
+## ◈ Professional Network
+
 <div align="center">
 <a href="https://www.linkedin.com/in/hanie-akbari-701316450/">
   <img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-85CED1?style=for-the-badge&logo=linkedin&logoColor=0D1117&labelColor=0D1117" alt="LinkedIn"/>
@@ -121,6 +141,7 @@ Status	In progress
   <img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20WORK-85CED1?style=for-the-badge&logo=github&logoColor=0D1117&labelColor=0D1117" alt="GitHub"/>
 </a>
 </div>
+
 <div align="center">
 Always Learning. Always Building. Always Improving.
 <br/>
